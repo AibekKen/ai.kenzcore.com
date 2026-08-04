@@ -27,7 +27,7 @@
       submitBtn: 'Запросить демонстрацию',
       successTitle: 'Заявка принята.',
       successText: 'Мы свяжемся с вами в течение одного рабочего дня по указанному email или телефону.',
-      errorText: 'Не удалось отправить заявку. Попробуйте ещё раз или напишите на info@kenzcore.com.',
+      errorText: 'Не удалось отправить заявку. Попробуйте ещё раз или напишите на kenzcorestudio@gmail.com.',
       footerLegal: 'Kenzcore studio, Казахстан',
       footerPrivacy: 'Политика конфиденциальности',
       steps: [
@@ -92,7 +92,7 @@
       submitBtn: 'Демо сұрау',
       successTitle: 'Өтінім қабылданды.',
       successText: 'Бір жұмыс күні ішінде көрсетілген email немесе телефон арқылы хабарласамыз.',
-      errorText: 'Өтінімді жіберу мүмкін болмады. Қайталап көріңіз немесе info@kenzcore.com мекенжайына жазыңыз.',
+      errorText: 'Өтінімді жіберу мүмкін болмады. Қайталап көріңіз немесе kenzcorestudio@gmail.com мекенжайына жазыңыз.',
       footerLegal: 'Kenzcore studio, Қазақстан',
       footerPrivacy: 'Құпиялылық саясаты',
       steps: [
@@ -157,7 +157,7 @@
       submitBtn: 'Request a demo',
       successTitle: 'Request received.',
       successText: 'We’ll contact you within one business day at the email or phone number provided.',
-      errorText: 'Couldn’t send your request. Please try again or email info@kenzcore.com.',
+      errorText: 'Couldn’t send your request. Please try again or email kenzcorestudio@gmail.com.',
       footerLegal: 'Kenzcore studio, Kazakhstan',
       footerPrivacy: 'Privacy Policy',
       steps: [
