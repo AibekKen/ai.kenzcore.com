@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Kenzcore AI — локальный ИИ-ассистент для работы с внутренними документами</title>
+<meta name="description" content="Локальный ИИ-помощник, который работает внутри инфраструктуры компании: отвечает на вопросы по договорам, регламентам и данным, без передачи документов во внешние облачные ИИ-сервисы.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://ai.kenzcore.com/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kenzcore AI">
+<meta property="og:url" content="https://ai.kenzcore.com/">
+<meta property="og:title" content="Kenzcore AI — локальный ИИ-ассистент для работы с внутренними документами">
+<meta property="og:description" content="Отвечает на вопросы по договорам, регламентам и внутренним базам знаний. Работает внутри вашей инфраструктуры, без OpenAI, Google и других внешних облаков.">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="kk_KZ">
+<meta property="og:locale:alternate" content="en_US">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Kenzcore AI — локальный ИИ-ассистент для работы с внутренними документами">
+<meta name="twitter:description" content="Работает внутри вашей инфраструктуры, без выхода в интернет. Бесплатный аудит: обращаются ли сотрудники к публичным ИИ-сервисам.">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23a8481f'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-weight='700' font-size='18' fill='%23faf7f4' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400&family=PT+Sans:wght@400;600;700&family=PT+Mono&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "serviceType": "Локальный ИИ-ассистент для внутренних документов",
+  "name": "Kenzcore AI",
+  "description": "Локальный ИИ-помощник, разворачиваемый внутри инфраструктуры компании: отвечает на вопросы по договорам, регламентам и внутренним базам знаний без передачи данных во внешние облачные ИИ-сервисы.",
+  "provider": {
+    "@type": "Organization",
+    "name": "Kenzcore studio",
+    "email": "info@kenzcore.com",
+    "areaServed": "KZ"
+  },
+  "areaServed": { "@type": "Country", "name": "Kazakhstan" },
+  "audience": {
+    "@type": "BusinessAudience",
+    "audienceType": "IT-директора, безопасники и управляющие партнёры средних компаний"
+  },
+  "offers": {
+    "@type": "Offer",
+    "name": "Бесплатный аудит использования публичных ИИ-сервисов сотрудниками",
+    "price": "0",
+    "priceCurrency": "KZT"
+  }
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <span class="wordmark">Kenzcore AI</span>
+    <div class="header-right">
+      <div class="lang-switch" role="group" aria-label="Язык страницы">
+        <button type="button" data-lang="ru" aria-current="true">RU</button>
+        <button type="button" data-lang="kk" aria-current="false">KZ</button>
+        <button type="button" data-lang="en" aria-current="false">EN</button>
+      </div>
+      <a href="#audit-form" class="cta cta--small" data-i18n="cta">Запросить демонстрацию</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- Hero -->
+  <section class="hero section-pad wrap">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <div class="eyebrow" data-i18n="heroEyebrow">Локальный ИИ-помощник для работы с внутренними документами</div>
+        <h1 data-i18n="heroH1">ИИ-помощник для ваших документов, который никогда не покидает вашу инфраструктуру</h1>
+        <p data-i18n="heroSub">Kenzcore AI отвечает на вопросы по договорам, регламентам и внутренним базам знаний. Работает на серверах внутри вашей инфраструктуры, без подключения к OpenAI, Google или любому другому внешнему облаку.</p>
+        <a href="#audit-form" class="cta cta--large" data-i18n="cta">Запросить демонстрацию</a>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-doc">
+          <div class="hero-doc-title" data-i18n="heroDocTitle">Договор оказания услуг №14/26</div>
+          <div class="hero-doc-line" style="width:88%"></div>
+          <div class="hero-doc-line" style="width:95%"></div>
+          <div class="hero-doc-line" style="width:70%"></div>
+          <div class="hero-doc-line" style="width:90%"></div>
+          <div class="hero-doc-line gap" style="width:60%"></div>
+          <div class="hero-doc-line" style="width:82%"></div>
+          <div class="hero-doc-line" style="width:97%"></div>
+          <div class="hero-doc-line" style="width:65%"></div>
+        </div>
+        <div class="hero-caption" data-i18n="heroCaption">то, что сегодня оказывается в чужом облаке</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problem -->
+  <section class="section-pad bg-alt">
+    <div class="wrap--narrow text-block">
+      <div class="eyebrow" data-i18n="problemEyebrow">Проблема</div>
+      <h2 data-i18n="problemH2">Это уже происходит, просто без вашего контроля</h2>
+      <p data-i18n="problemP1">Сотрудники экономят время и делают то же, что миллионы людей во всём мире: копируют фрагменты договоров, финансовых отчётов, медицинских записей и внутренней переписки в публичные ИИ-сервисы. Для них это обычный рабочий инструмент.</p>
+      <p data-i18n="problemP2">Для компании это данные, покинувшие периметр без согласования, без журнала действий и без возможности их отозвать. Ни антивирус, ни DLP-система, настроенная несколько лет назад, обычно не видят этот канал. В индустрии это уже называют «теневым ИИ»: использование публичных сервисов сотрудниками в обход политик компании.</p>
+    </div>
+  </section>
+
+  <!-- Solution -->
+  <section class="section-pad wrap solution">
+    <div class="eyebrow" data-i18n="solutionEyebrow">Как это работает</div>
+    <h2 class="section-h2" data-i18n="solutionH2">Локальный ИИ-помощник, который не выходит в интернет</h2>
+    <div class="cols-row">
+      <div>
+        <div class="step-n">01</div>
+        <p class="step-text" data-i18n="steps.0.text">Разворачиваем ассистента на серверах внутри вашей инфраструктуры или в изолированном контуре, без подключения к OpenAI, Google и другим внешним ИИ-провайдерам.</p>
+      </div>
+      <div>
+        <div class="step-n">02</div>
+        <p class="step-text" data-i18n="steps.1.text">Подключаем внутренние документы и таблицы: регламенты, договоры, политики, базы знаний, данные, чтобы сотрудники получали ответы без необходимости открывать сторонние сервисы.</p>
+      </div>
+      <div>
+        <div class="step-n">03</div>
+        <p class="step-text" data-i18n="steps.2.text">Даём службе информационной безопасности доступ к коду и конфигурации для проверки и получаем канал, который проще контролировать, чем десятки личных аккаунтов ChatGPT.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Chat demo mockup (intentionally neutral, not brand-styled) -->
+  <section class="chat-section" aria-label="Пример интерфейса ассистента">
+    <div class="chat-app">
+      <div class="chat-app-row">
+        <div class="chat-sidebar">
+          <div class="chat-brand">
+            <div class="chat-brand-mark">K</div>
+            <div class="chat-brand-name">Локальный ассистент<br>(Kenzcore AI)</div>
+          </div>
+          <div class="chat-nav-item"><span>+</span> <span data-i18n="newChat">Новый чат</span></div>
+          <div class="chat-nav-item" data-i18n="searchNav">Поиск</div>
+          <div class="chat-nav-item" data-i18n="notesNav">Заметки</div>
+          <div class="chat-nav-item gap" data-i18n="workspaceNav">Рабочее пространство</div>
+          <div class="chat-nav-label" data-i18n="todayLabel">Сегодня</div>
+          <div class="chat-history-item" data-i18n="chatsToday.0">Договор №14/26</div>
+          <div class="chat-nav-label spaced" data-i18n="yesterdayLabel">Вчера</div>
+          <div class="chat-history-item muted" data-i18n="chatsYesterday.0">Регламент удалённой работы</div>
+          <div class="chat-history-item muted" data-i18n="chatsYesterday.1">Отчёт по продажам Q2</div>
+          <div class="chat-history-item muted" data-i18n="chatsYesterday.2">Политика конфиденциальности</div>
+        </div>
+        <div class="chat-main">
+          <div class="chat-model">
+            <div class="chat-model-mark">K</div>
+            <div class="chat-model-name" data-i18n="modelName">kenzcore-local</div>
+          </div>
+          <div class="chat-input-pill">
+            <div class="chat-greeting" data-i18n="greeting">Чем я могу помочь вам сегодня?</div>
+            <div class="chat-send-row"><div class="chat-send-btn">↑</div></div>
+          </div>
+          <div class="chat-suggested">
+            <div class="chat-suggested-label">⚡ <span data-i18n="suggestedLabel">Предложено</span></div>
+            <div class="chat-suggestion">
+              <div class="chat-suggestion-title" data-i18n="suggestions.0.title">Проверить пункт договора</div>
+              <div class="chat-suggestion-sub" data-i18n="suggestions.0.sub">условия расторжения и штрафы</div>
+            </div>
+            <div class="chat-suggestion">
+              <div class="chat-suggestion-title" data-i18n="suggestions.1.title">Найти регламент</div>
+              <div class="chat-suggestion-sub" data-i18n="suggestions.1.sub">по отпускам и удалённой работе</div>
+            </div>
+            <div class="chat-suggestion">
+              <div class="chat-suggestion-title" data-i18n="suggestions.2.title">Разобрать таблицу</div>
+              <div class="chat-suggestion-sub" data-i18n="suggestions.2.sub">отчёт по продажам за квартал</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Results -->
+  <section class="section-pad bg-alt">
+    <div class="wrap--narrow">
+      <div class="eyebrow" data-i18n="resultsEyebrow">Что получает компания</div>
+      <h2 class="section-h2" style="margin-bottom:12px" data-i18n="resultsH2">Что меняется после внедрения</h2>
+      <p class="results-sub" data-i18n="resultsSub">Конкретные последствия, а не абстрактное «повышение эффективности».</p>
+      <div>
+        <div class="results-list-item">
+          <div class="results-bullet">·</div>
+          <p data-i18n="deliverables.0">Сотрудники получают быстрые ответы по договорам, регламентам и внутренним базам знаний без выхода за пределы периметра компании.</p>
+        </div>
+        <div class="results-list-item">
+          <div class="results-bullet">·</div>
+          <p data-i18n="deliverables.1">Новые сотрудники находят ответы по продуктам и процессам сами, не отвлекая опытных коллег повторяющимися вопросами.</p>
+        </div>
+        <div class="results-list-item">
+          <div class="results-bullet">·</div>
+          <p data-i18n="deliverables.2">Ассистент отвечает на вопросы по таблицам и данным компании: помогает разобраться в цифрах без отдельного аналитика.</p>
+        </div>
+        <div class="results-list-item">
+          <div class="results-bullet">·</div>
+          <p data-i18n="deliverables.3">Служба информационной безопасности видит и контролирует, какие данные обрабатывает ассистент.</p>
+        </div>
+        <div class="results-list-item">
+          <div class="results-bullet">·</div>
+          <p data-i18n="deliverables.4">Компания не зависит от иностранного облачного ИИ-провайдера и его условий доступа.</p>
+        </div>
+        <div class="results-list-item">
+          <div class="results-bullet">·</div>
+          <p data-i18n="deliverables.5">Внедрение не требует содержать собственную команду разработки или ML.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust -->
+  <section class="section-pad wrap trust">
+    <div class="eyebrow" data-i18n="trustEyebrow">Почему можно доверять раньше результата</div>
+    <h2 class="section-h2" data-i18n="trustH2">Три вещи, которые проверяются раньше, чем нам поверят на слово</h2>
+    <div class="cols-row">
+      <div>
+        <div class="trust-title" data-i18n="trustItems.0.title">NDA до начала работ</div>
+        <p class="trust-text" data-i18n="trustItems.0.text">Готовы подписать соглашение о неразглашении до того, как увидим хотя бы один документ вашей компании.</p>
+      </div>
+      <div>
+        <div class="trust-title" data-i18n="trustItems.1.title">Открытый код и конфигурация</div>
+        <p class="trust-text" data-i18n="trustItems.1.text">Ваша служба информационной безопасности может проверить, как именно работает ассистент, до и после установки.</p>
+      </div>
+      <div>
+        <div class="trust-title" data-i18n="trustItems.2.title">Без иностранного облачного ИИ-провайдера</div>
+        <p class="trust-text" data-i18n="trustItems.2.text">Ассистент работает в вашей инфраструктуре. Полной гарантии от любых утечек не даём, но можем показать, где проходит граница ответственности.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA / Form -->
+  <section id="audit-form" class="form-section bg-alt">
+    <div class="wrap--narrow">
+      <div class="eyebrow" data-i18n="formEyebrow">Следующий шаг</div>
+      <h2 class="section-h2" style="margin-bottom:14px" data-i18n="formH2">Оставьте заявку на демонстрацию</h2>
+      <p class="form-sub" data-i18n="formSub">Оставьте рабочие контакты. Мы свяжемся в течение одного рабочего дня и покажем, как ассистент работает с документами вашей компании.</p>
+
+      <form id="audit-form-el" novalidate>
+        <div style="position:absolute;left:-9999px;top:-9999px;" aria-hidden="true">
+          <label for="f-website">Website</label>
+          <input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off">
+        </div>
+        <div class="form-grid">
+          <div class="field">
+            <label for="f-name" data-i18n="labelName">Имя *</label>
+            <input id="f-name" name="name" type="text" required autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="f-company" data-i18n="labelCompany">Компания *</label>
+            <input id="f-company" name="company" type="text" required autocomplete="organization">
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-email" data-i18n="labelEmail">Рабочий email *</label>
+          <input id="f-email" name="email" type="email" required autocomplete="email">
+        </div>
+        <div class="field field--phone">
+          <label for="f-phone"><span data-i18n="labelPhone">Телефон</span> *</label>
+          <input id="f-phone" name="phone" type="tel" required autocomplete="tel">
+        </div>
+        <p id="form-error" class="form-error" hidden data-i18n="errorText">Не удалось отправить заявку. Попробуйте ещё раз или напишите на info@kenzcore.com.</p>
+        <button type="submit" class="cta cta--large cta--block" data-i18n="submitBtn">Запросить демонстрацию</button>
+      </form>
+
+      <div class="form-success" id="form-success" hidden>
+        <div class="form-success-title" data-i18n="successTitle">Заявка принята.</div>
+        <p data-i18n="successText">Мы свяжемся с вами в течение одного рабочего дня по указанному email или телефону.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">Kenzcore AI</div>
+    <div data-i18n="footerLegal">Kenzcore studio, Казахстан</div>
+    <div>info@kenzcore.com</div>
+    <a href="#" data-i18n="footerPrivacy">Политика конфиденциальности</a>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

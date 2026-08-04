@@ -1,0 +1,14 @@
+{
+  "name": "kenzcore-lead-relay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Receives the audit-request form POST from the landing page and forwards it to Telegram. No external dependencies.",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
