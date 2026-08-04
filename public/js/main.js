@@ -202,6 +202,22 @@
   var currentLang = 'ru';
   var LEAD_ENDPOINT = '/api/lead';
 
+  // Read ad click ids / UTM params straight from the landing URL, once,
+  // client-side only — no cookie, no storage, no third-party script.
+  // Rides along with the lead so conversions can be attributed manually
+  // in Google Ads / Yandex Direct without adding a tracking pixel.
+  function captureSource() {
+    var params = new URLSearchParams(window.location.search);
+    var keys = ['gclid', 'yclid', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+    var parts = [];
+    for (var i = 0; i < keys.length; i++) {
+      var v = params.get(keys[i]);
+      if (v) parts.push(keys[i] + '=' + v);
+    }
+    return parts.join('; ');
+  }
+  var leadSource = captureSource();
+
   function resolve(dict, path) {
     var parts = path.split('.');
     var val = dict;
@@ -266,7 +282,8 @@
         email: form.elements.email.value,
         phone: form.elements.phone.value,
         website: form.elements.website.value, // honeypot
-        lang: currentLang
+        lang: currentLang,
+        source: leadSource
       };
 
       fetch(LEAD_ENDPOINT, {

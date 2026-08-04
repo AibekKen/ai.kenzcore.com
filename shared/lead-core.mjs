@@ -21,24 +21,27 @@ export function validateLead(payload) {
   const phone = cleanField(payload.phone);
   const lang = cleanField(payload.lang) || 'ru';
   const website = cleanField(payload.website); // honeypot
+  const source = cleanField(payload.source); // gclid/yclid/utm_*, read from the landing URL client-side
 
   if (website !== '') return { ok: true, isSpam: true };
   if (!name || !company || !email || !phone || !isValidEmail(email)) {
     return { ok: false };
   }
-  return { ok: true, isSpam: false, name, company, email, phone, lang };
+  return { ok: true, isSpam: false, name, company, email, phone, lang, source };
 }
 
-export function buildLeadMessage({ name, company, email, phone, lang, submittedAt }) {
-  return [
+export function buildLeadMessage({ name, company, email, phone, lang, source, submittedAt }) {
+  const lines = [
     'Новая заявка с ai.kenzcore.com',
     `Имя: ${name}`,
     `Компания: ${company}`,
     `Email: ${email}`,
     `Телефон: ${phone}`,
     `Язык страницы: ${lang}`,
-    `Время: ${submittedAt}`,
-  ].join('\n');
+  ];
+  if (source) lines.push(`Источник: ${source}`);
+  lines.push(`Время: ${submittedAt}`);
+  return lines.join('\n');
 }
 
 export async function sendToTelegram({ token, chatId, text }) {
