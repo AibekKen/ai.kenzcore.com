@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#F7F8F6">
+
+<title>Закрытый AI-чат для компании: что это и как развернуть — Kenzcore AI</title>
+<meta name="description" content="Приватный корпоративный AI-чат на локальной LLM: как он работает внутри периметра компании, чем отличается от ChatGPT, какие нужны ресурсы и с чего начать внедрение.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://ai.kenzcore.com/articles/zakrytyy-ai-chat-dlya-kompanii.html">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Kenzcore AI">
+<meta property="og:url" content="https://ai.kenzcore.com/articles/zakrytyy-ai-chat-dlya-kompanii.html">
+<meta property="og:title" content="Закрытый AI-чат для компании: что это и как развернуть">
+<meta property="og:description" content="Приватный корпоративный чат на локальной LLM: как он работает внутри периметра и с чего начать.">
+<meta property="og:locale" content="ru_RU">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230E7C52'/%3E%3Ctext x='16' y='22' font-family='Inter,Arial,sans-serif' font-weight='700' font-size='17' fill='%23F7F8F6' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=PT+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Закрытый AI-чат для компании: что это и как развернуть",
+  "description": "Приватный корпоративный AI-чат на локальной LLM: как он работает внутри периметра компании и с чего начать.",
+  "inLanguage": "ru",
+  "mainEntityOfPage": "https://ai.kenzcore.com/articles/zakrytyy-ai-chat-dlya-kompanii.html",
+  "author": { "@type": "Organization", "name": "Kenzcore studio" },
+  "publisher": { "@type": "Organization", "name": "Kenzcore AI" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Что такое закрытый AI-чат?", "acceptedAnswer": { "@type": "Answer", "text": "Это корпоративный чат-интерфейс к языковой модели, которая работает внутри инфраструктуры компании и подключена к её внутренним документам. Запросы и данные не покидают периметр компании." } },
+    { "@type": "Question", "name": "Можно ли развернуть AI-чат в закрытом контуре без интернета?", "acceptedAnswer": { "@type": "Answer", "text": "Да. Локальную LLM можно развернуть в изолированном контуре. Конкретные условия зависят от инфраструктуры компании и требований информационной безопасности." } }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="../" class="wordmark"><span class="wordmark-mark" aria-hidden="true">K</span><span>Kenzcore AI</span></a>
+    <a href="../#lead" class="cta cta--sm" data-track="click_demo" data-loc="article_header">Запросить демонстрацию</a>
+  </div>
+</header>
+
+<main class="article">
+  <nav class="article-breadcrumb"><a href="../">Kenzcore AI</a> → Материалы → Закрытый AI-чат для компании</nav>
+  <h1>Закрытый AI-чат для компании: что это и как развернуть</h1>
+  <div class="article-meta">Разбор для CTO, CIO и руководителей IT</div>
+
+  <div class="article-body">
+    <p>«Можно ли сделать свой ChatGPT, но чтобы данные никуда не уходили?» — с этого запроса обычно начинается проект. Речь идёт о закрытом (приватном) AI-чате: том же удобном интерфейсе, но развёрнутом внутри инфраструктуры компании.</p>
+
+    <h2>Что такое закрытый AI-чат</h2>
+    <p>Это корпоративный чат-интерфейс к языковой модели (LLM), которая:</p>
+    <ul>
+      <li>работает на серверах компании — в собственном дата-центре, частном облаке или изолированном контуре;</li>
+      <li>подключена к внутренним документам: регламентам, договорам, политикам, базе знаний;</li>
+      <li>отвечает на вопросы сотрудников и показывает, на какие документы опирается ответ;</li>
+      <li>не требует передавать запросы и документы в публичные AI-сервисы.</li>
+    </ul>
+
+    <h2>Чем это отличается от публичного ChatGPT</h2>
+    <ul>
+      <li><strong>Расположение данных.</strong> Запрос, документы и ответ модели остаются внутри периметра компании.</li>
+      <li><strong>Контроль.</strong> Компания управляет инфраструктурой и доступом; служба ИБ может проверить код и конфигурацию.</li>
+      <li><strong>Знания.</strong> Модель отвечает по внутренним документам компании, а не по публичным данным из интернета.</li>
+      <li><strong>Независимость.</strong> Нет привязки к тарифам и условиям доступа внешнего облачного провайдера.</li>
+    </ul>
+
+    <h2>Из чего он состоит</h2>
+    <p>Типовой стек закрытого AI-чата:</p>
+    <ul>
+      <li><strong>Локальный рантайм</strong> для запуска моделей (например, Ollama) на сервере компании;</li>
+      <li><strong>Открытая языковая модель</strong> подходящего размера (например, семейства Qwen или Llama) — выбор зависит от задач и доступных вычислительных ресурсов;</li>
+      <li><strong>Слой поиска по документам</strong>, который находит релевантные фрагменты и передаёт их модели вместе с вопросом;</li>
+      <li><strong>Корпоративный веб-интерфейс</strong> для сотрудников с историей чатов и ссылками на источники.</li>
+    </ul>
+
+    <div class="article-callout">Kenzcore AI — это бренд и работа по развёртыванию и настройке таких моделей под ваши документы, а не отдельная собственная модель.</div>
+
+    <h2>Какие нужны ресурсы</h2>
+    <p>Требования к серверу, GPU/CPU и хранению данных зависят от выбранной модели и ожидаемой нагрузки. Небольшие модели запускаются на CPU или одной GPU; для более качественных ответов и высокой нагрузки нужна более мощная конфигурация. Точные параметры имеет смысл считать под конкретный сценарий на технической консультации.</p>
+
+    <h2>С чего начать</h2>
+    <ol>
+      <li>Определите 1–2 сценария, где поиск по документам экономит больше всего времени (договоры, регламенты, база знаний).</li>
+      <li>Соберите ограниченный набор документов для пилота.</li>
+      <li>Согласуйте с ИБ способ развёртывания и границу обработки данных.</li>
+      <li>Запустите пилот и оцените качество ответов на реальных данных.</li>
+    </ol>
+    <p>Полной гарантии от любых утечек не даёт ни одно решение — но закрытый контур позволяет чётко обозначить, где проходит граница ответственности, и держать её под контролем компании.</p>
+  </div>
+
+  <div class="article-cta">
+    <h2>Хотите увидеть закрытый AI-чат на своих документах?</h2>
+    <p>Покажем, как развернуть локальную LLM в вашей инфраструктуре, и обсудим пилот.</p>
+    <a href="../#lead" class="cta cta--lg cta--onDark" data-track="click_demo" data-loc="article_zakrytyy">Запросить демонстрацию</a>
+    <div class="article-cta-alt">или <a href="../#lead" data-track="click_contact" data-loc="article_zakrytyy">обсудить консультацию</a></div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">Kenzcore AI</div>
+    <div>Kenzcore studio, Казахстан</div>
+    <div><a href="mailto:kenzcorestudio@gmail.com">kenzcorestudio@gmail.com</a></div>
+    <a href="../privacy.html">Политика конфиденциальности</a>
+  </div>
+</footer>
+
+<script>
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest && e.target.closest('[data-track]');
+    if (!el) return;
+    try {
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ event: el.getAttribute('data-track'), location: el.getAttribute('data-loc') || 'article' });
+    } catch (x) {}
+  });
+</script>
+</body>
+</html>

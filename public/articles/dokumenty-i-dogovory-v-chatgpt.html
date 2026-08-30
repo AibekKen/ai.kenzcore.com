@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#F7F8F6">
+
+<title>Можно ли отправлять договоры и конфиденциальные документы в ChatGPT? — Kenzcore AI</title>
+<meta name="description" content="Что происходит с текстом договора после отправки в ChatGPT, что говорят условия сервисов, почему для компании этого может быть недостаточно и какие есть безопасные альтернативы.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://ai.kenzcore.com/articles/dokumenty-i-dogovory-v-chatgpt.html">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Kenzcore AI">
+<meta property="og:url" content="https://ai.kenzcore.com/articles/dokumenty-i-dogovory-v-chatgpt.html">
+<meta property="og:title" content="Можно ли отправлять договоры и конфиденциальные документы в ChatGPT?">
+<meta property="og:description" content="Что происходит с текстом договора после отправки в публичный AI и какие есть безопасные альтернативы.">
+<meta property="og:locale" content="ru_RU">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230E7C52'/%3E%3Ctext x='16' y='22' font-family='Inter,Arial,sans-serif' font-weight='700' font-size='17' fill='%23F7F8F6' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=PT+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Можно ли отправлять договоры и конфиденциальные документы в ChatGPT?",
+  "description": "Что происходит с текстом договора после отправки в ChatGPT, что говорят условия сервисов и какие есть безопасные альтернативы.",
+  "inLanguage": "ru",
+  "mainEntityOfPage": "https://ai.kenzcore.com/articles/dokumenty-i-dogovory-v-chatgpt.html",
+  "author": { "@type": "Organization", "name": "Kenzcore studio" },
+  "publisher": { "@type": "Organization", "name": "Kenzcore AI" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Безопасно ли отправлять договор в ChatGPT?", "acceptedAnswer": { "@type": "Answer", "text": "Текст договора при этом покидает периметр компании и обрабатывается на стороне внешнего провайдера. В личных тарифах переписка по умолчанию может использоваться для обучения моделей, если это не отключено. Для корпоративных данных безопаснее использовать AI внутри собственной инфраструктуры." } },
+    { "@type": "Question", "name": "Обучается ли ChatGPT на моих документах?", "acceptedAnswer": { "@type": "Answer", "text": "В личных тарифах ChatGPT содержимое переписки по умолчанию может использоваться для улучшения моделей, пока пользователь не отключит это в настройках. В корпоративных тарифах и через API провайдеры обычно заявляют, что не обучаются на данных клиента по умолчанию, но данные всё равно передаются во внешнюю инфраструктуру." } }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="../" class="wordmark"><span class="wordmark-mark" aria-hidden="true">K</span><span>Kenzcore AI</span></a>
+    <a href="../#lead" class="cta cta--sm" data-track="click_demo" data-loc="article_header">Запросить демонстрацию</a>
+  </div>
+</header>
+
+<main class="article">
+  <nav class="article-breadcrumb"><a href="../">Kenzcore AI</a> → Материалы → Договоры и документы в ChatGPT</nav>
+  <h1>Можно ли отправлять договоры и конфиденциальные документы в ChatGPT?</h1>
+  <div class="article-meta">Разбор для IT и информационной безопасности</div>
+
+  <div class="article-body">
+    <p>Вопрос возникает почти в каждой компании: сотрудник хочет быстро найти пункт в договоре, свести цифры из финансового отчёта или переписать регламент — и первым делом открывает ChatGPT. Формально запрета часто нет. Разберём, что при этом происходит с данными и когда это действительно допустимо.</p>
+
+    <h2>Что происходит с документом после отправки</h2>
+    <p>Когда вы вставляете текст договора в ChatGPT или загружаете файл, содержимое передаётся на серверы внешнего провайдера, обрабатывается там и сохраняется в истории переписки. С этого момента фрагмент документа:</p>
+    <ul>
+      <li>находится за пределами периметра компании и вне её систем контроля доступа;</li>
+      <li>подчиняется условиям и юрисдикции стороннего сервиса, а не вашим внутренним политикам;</li>
+      <li>не отражается в журналах вашей DLP-системы и обычно не виден службе ИБ;</li>
+      <li>не может быть гарантированно «отозван» — вы уже не управляете его копиями.</li>
+    </ul>
+
+    <h2>Что говорят условия сервисов</h2>
+    <p>Важно различать тарифы:</p>
+    <ul>
+      <li><strong>Личные тарифы (Free, Plus).</strong> По умолчанию содержимое переписки может использоваться для улучшения моделей, пока пользователь не отключит это в настройках или не использует режим временного чата.</li>
+      <li><strong>Корпоративные тарифы и API.</strong> Провайдеры обычно заявляют, что не обучаются на данных клиента по умолчанию и предлагают договорные гарантии. Но данные всё равно передаются и обрабатываются во внешней инфраструктуре — просто с другими условиями.</li>
+    </ul>
+    <p>То есть даже «безопасный» корпоративный вариант не отменяет сам факт передачи корпоративной информации наружу.</p>
+
+    <h2>Почему для компании этого может быть недостаточно</h2>
+    <p>Для сотрудника это удобный инструмент. Для компании — несколько отдельных рисков:</p>
+    <ul>
+      <li><strong>Потеря контроля.</strong> Компания не решает, где хранятся данные и кто к ним имеет доступ на стороне провайдера.</li>
+      <li><strong>Обязательства перед клиентами.</strong> Договоры и клиентские данные часто закрыты NDA, который не предусматривает передачу третьим лицам.</li>
+      <li><strong>Регуляторные требования.</strong> Для банков, страховых, госкомпаний и операторов персональных данных трансграничная передача может быть ограничена.</li>
+      <li><strong>Теневой канал.</strong> Использование личных аккаунтов в обход политик компании — это «Shadow AI», который сложно контролировать.</li>
+    </ul>
+
+    <div class="article-callout">Ключевой вопрос не в том, «обучается ли ChatGPT на моём тексте», а в том, покидает ли корпоративная информация периметр компании без согласования и журнала.</div>
+
+    <h2>Когда отправка в публичный AI допустима</h2>
+    <ul>
+      <li>данные обезличены и не позволяют идентифицировать компанию, клиента или сделку;</li>
+      <li>это заведомо публичная информация (например, типовой шаблон из открытых источников);</li>
+      <li>использование согласовано со службой ИБ и укладывается в политику компании и условия договоров с клиентами.</li>
+    </ul>
+
+    <h2>Безопасная альтернатива: AI внутри вашего периметра</h2>
+    <p>Вместо запрета AI компании разворачивают <strong>локальную LLM</strong> внутри собственной инфраструктуры или в изолированном контуре. Такой ассистент отвечает на вопросы по договорам, регламентам и базе знаний, показывает источники ответа — и при этом запрос, документы и ответ модели не требуется отправлять в публичные AI-сервисы.</p>
+    <p>Это тот же повседневный сценарий — «найди пункт про расторжение», «сведи цифры из отчёта» — но данные остаются под контролем компании, а службе ИБ доступны код и конфигурация для проверки.</p>
+  </div>
+
+  <div class="article-cta">
+    <h2>Нужен AI, который работает с документами внутри вашего периметра?</h2>
+    <p>Покажем, как развернуть локальную LLM в вашей инфраструктуре, и обсудим пилот на ваших данных.</p>
+    <a href="../#lead" class="cta cta--lg cta--onDark" data-track="click_demo" data-loc="article_dogovory">Запросить демонстрацию</a>
+    <div class="article-cta-alt">или <a href="../#lead" data-track="click_contact" data-loc="article_dogovory">обсудить консультацию</a></div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">Kenzcore AI</div>
+    <div>Kenzcore studio, Казахстан</div>
+    <div><a href="mailto:kenzcorestudio@gmail.com">kenzcorestudio@gmail.com</a></div>
+    <a href="../privacy.html">Политика конфиденциальности</a>
+  </div>
+</footer>
+
+<script>
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest && e.target.closest('[data-track]');
+    if (!el) return;
+    try {
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ event: el.getAttribute('data-track'), location: el.getAttribute('data-loc') || 'article' });
+    } catch (x) {}
+  });
+</script>
+</body>
+</html>

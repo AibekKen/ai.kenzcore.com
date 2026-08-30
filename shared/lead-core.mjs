@@ -19,26 +19,27 @@ export function validateLead(payload) {
   const company = cleanField(payload.company);
   const email = cleanField(payload.email);
   const phone = cleanField(payload.phone);
+  const task = cleanField(payload.task);
   const lang = cleanField(payload.lang) || 'ru';
   const website = cleanField(payload.website); // honeypot
   const source = cleanField(payload.source); // gclid/yclid/utm_*, read from the landing URL client-side
 
   if (website !== '') return { ok: true, isSpam: true };
-  if (!name || !company || !email || !phone || !isValidEmail(email)) {
-    return { ok: false };
-  }
-  return { ok: true, isSpam: false, name, company, email, phone, lang, source };
+  // Only phone is required. Name, company and email are optional; email,
+  // if given, must still look valid.
+  if (!phone) return { ok: false };
+  if (email && !isValidEmail(email)) return { ok: false };
+  return { ok: true, isSpam: false, name, company, email, phone, task, lang, source };
 }
 
-export function buildLeadMessage({ name, company, email, phone, lang, source, submittedAt }) {
-  const lines = [
-    'Новая заявка с ai.kenzcore.com',
-    `Имя: ${name}`,
-    `Компания: ${company}`,
-    `Email: ${email}`,
-    `Телефон: ${phone}`,
-    `Язык страницы: ${lang}`,
-  ];
+export function buildLeadMessage({ name, company, email, phone, task, lang, source, submittedAt }) {
+  const lines = ['Новая заявка с ai.kenzcore.com'];
+  if (name) lines.push(`Имя: ${name}`);
+  if (company) lines.push(`Компания: ${company}`);
+  if (email) lines.push(`Email: ${email}`);
+  lines.push(`Телефон: ${phone}`);
+  if (task) lines.push(`Задача: ${task}`);
+  lines.push(`Язык страницы: ${lang}`);
   if (source) lines.push(`Источник: ${source}`);
   lines.push(`Время: ${submittedAt}`);
   return lines.join('\n');
