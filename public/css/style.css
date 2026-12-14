@@ -680,6 +680,12 @@ p { margin: 0; }
 .footer-brand { font-weight: 600; color: var(--text); letter-spacing: -0.01em; }
 .footer-inner a { color: var(--text-muted); }
 .footer-inner a:hover { color: var(--accent); }
+.footer-projects { max-width: var(--maxw); margin: 0 auto 28px; font-size: 14px; color: var(--text-muted); }
+.footer-projects-title { font-weight: 600; color: var(--text); margin-bottom: 12px; }
+.footer-projects ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px 24px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+.footer-projects a { color: var(--text); font-weight: 600; }
+.footer-projects a:hover { color: var(--accent); }
+.footer-projects span { display: block; margin-top: 4px; line-height: 1.45; }
 
 /* ---------- Sticky mobile CTA ---------- */
 .mobile-cta {
